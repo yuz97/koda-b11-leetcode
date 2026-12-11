@@ -2,9 +2,8 @@
 // const lastIndex = (arr) => {
 //   if (arr.length === 0) {
 //     return -1;
-//   } else {
-//     return arr[arr.length-1];
 //   }
+//     return arr[arr.length-1];
 // };
 
 Array.prototype.last = function () {
