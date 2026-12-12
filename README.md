@@ -5,3 +5,4 @@
 3. [2618] Check if Object instance of Class (Medium)
 4. [2624] SnailTraversal (Medium)
 5. [2727] Is Object Empty
+6. [2626] Array Reduce Transformation
