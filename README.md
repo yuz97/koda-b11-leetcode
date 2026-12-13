@@ -6,3 +6,4 @@
 4. [2624] SnailTraversal (Medium)
 5. [2727] Is Object Empty
 6. [2626] Array Reduce Transformation
+7. [2629] Function Composition
