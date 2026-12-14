@@ -9,4 +9,5 @@
 7. [2629] Function Composition
 8. [2634] Filter Elements from Array
 9. [2621] Sleep
-10. [2635]Apply Transform Over Each Element in Array
+10. [2635] Apply Transform Over Each Element in Array
+11. [2724] Sort By
