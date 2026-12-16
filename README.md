@@ -11,3 +11,5 @@
 9. [2621] Sleep
 10. [2635] Apply Transform Over Each Element in Array
 11. [2724] Sort By
+12. [2665] Counter II
+13. [2667] Create Hello World Function
