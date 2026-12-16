@@ -13,3 +13,4 @@
 11. [2724] Sort By (Easy)
 12. [2665] Counter II (Easy)
 13. [2667] Create Hello World Function (Easy)
+14. [2666] Allow One Function Call (Easy)
