@@ -4,12 +4,12 @@
 2. [2620] Count (Easy)
 3. [2618] Check if Object instance of Class (Medium)
 4. [2624] SnailTraversal (Medium)
-5. [2727] Is Object Empty
-6. [2626] Array Reduce Transformation
-7. [2629] Function Composition
-8. [2634] Filter Elements from Array
-9. [2621] Sleep
-10. [2635] Apply Transform Over Each Element in Array
-11. [2724] Sort By
-12. [2665] Counter II
-13. [2667] Create Hello World Function
+5. [2727] Is Object Empty (Easy)
+6. [2626] Array Reduce Transformation (Easy)
+7. [2629] Function Composition (Easy)
+8. [2634] Filter Elements from Array (Easy)
+9. [2621] Sleep (Easy)
+10. [2635] Apply Transform Over Each Element in Array (Easy)
+11. [2724] Sort By (Easy)
+12. [2665] Counter II (Easy)
+13. [2667] Create Hello World Function (Easy)
