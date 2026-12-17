@@ -14,3 +14,5 @@
 12. [2665] Counter II (Easy)
 13. [2667] Create Hello World Function (Easy)
 14. [2666] Allow One Function Call (Easy)
+15. [2677] Chunk Array (Easy)
+16. [2648] Generate Fibonacci Sequence (Easy)
